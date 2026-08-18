@@ -22,7 +22,6 @@ You can browse products, explore product details, add items to your cart and wis
 * 🔎 Explore and filter products
 * 📦 Product detail pages
 * 🖼️ Product image gallery with hover zoom
-* 🔍 Fullscreen product image modal
 * ❤️ Wishlist functionality
 * 🔐 Auth0 authentication
 * 👤 Protected user profile

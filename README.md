@@ -1,70 +1,158 @@
-# Getting Started with Create React App
+# Avelyn — eCommerce
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Avelyn is a modern, minimal eCommerce website designed around four lifestyle categories: **Beauty**, **Tech**, **Home**, and **Fragrance**.
 
-## Available Scripts
+It features a clean editorial aesthetic, intuitive navigation, responsive layouts, and a smooth shopping experience.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎥 Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Avelyn is live and deployed on Netlify.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🔗 **Live Demo:**  https://avelyn-ecommerce.netlify.app
 
-### `npm test`
+You can browse products, explore product details, add items to your cart and wishlist, and authenticate with Auth0 to access your profile and wishlist.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* 🛍️ Browse products by category
+* 🔎 Explore and filter products
+* 📦 Product detail pages
+* 🖼️ Product image gallery with hover zoom
+* 🔍 Fullscreen product image modal
+* ❤️ Wishlist functionality
+* 🔐 Auth0 authentication
+* 👤 Protected user profile
+* 🛒 Shopping cart with Redux Toolkit
+* 📱 Responsive mobile, tablet, and desktop layouts
+* 🦴 Loading skeletons
+* 🔔 Toast notifications
+* 📩 Newsletter subscription
+* 📄 Contact page
+* ℹ️ About page
+* 🔒 Privacy Policy
+* ⚖️ Terms & Conditions
+* 🔝 Scroll restoration and Back to Top button
+* 🧭 Client-side navigation with React Router
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+* **React** — UI development
+* **Material UI (MUI)** — Component library and styling
+* **Redux Toolkit** — Cart and application state management
+* **React Router** — Client-side routing
+* **Auth0** — Authentication and protected pages
+* **Axios** — API requests
+* **React Hot Toast** — Notifications
+* **DummyJSON API** — Product data
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🎨 Categories
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Avelyn currently features four main lifestyle categories:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* 💄 Beauty
+* 💻 Tech
+* 🏠 Home
+* 🌸 Fragrance
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🎯 Design Philosophy
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Avelyn follows a minimal, editorial-inspired design approach with:
 
-### Code Splitting
+* Soft neutral colors
+* Clean typography
+* Rounded UI elements
+* Spacious layouts
+* Subtle animations
+* Responsive design
+* A premium, calm visual aesthetic
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The design was inspired by modern lifestyle and premium retail brands, with a focus on simplicity, usability, and visual consistency.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🧩 Project Structure
 
-### Making a Progressive Web App
+```text
+src/
+├── assets/
+├── components/
+├── data/
+├── pages/
+├── redux/
+├── routes/
+├── services/
+├── theme/
+├── App.jsx
+└── ...
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🚀 Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### 1. Clone the repository
 
-### Deployment
+```bash
+git clone https://github.com/fghdr96/avelyn-ecommerce.git
+cd avelyn-ecommerce
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 2. Install dependencies
 
-### `npm run build` fails to minify
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 3. Configure environment variables
+
+Create a `.env` file in the root of the project and add your Auth0 configuration:
+
+```env
+REACT_APP_AUTH0_DOMAIN=your-auth0-domain
+REACT_APP_AUTH0_CLIENT_ID=your-auth0-client-id
+
+```
+
+Make sure your `.env` file is included in `.gitignore` and is **not committed to GitHub**.
+
+### 4. Start the development server
+
+```bash
+npm start
+```
+
+The application will be available at:
+
+http://localhost:3000
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+---
+
+
+## 👩🏻‍💻 Author
+
+**Farnaz**
+
+Computer Engineer & Frontend Developer
+
+---
+
+## 📄 License
+
+This project was created as a personal portfolio project.
